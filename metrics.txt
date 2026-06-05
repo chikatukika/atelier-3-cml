@@ -1,12 +1,12 @@
 RandomForestClassifier without-imbalance
-F1-score of Training is: 68.98 %
-F1-Score of Validation is: 56.34 %
+F1-score of Training is: 68.91 %
+F1-Score of Validation is: 57.14 %
 ----------------------------------------
 RandomForestClassifier with-class-weights
-F1-score of Training is: 78.71 %
-F1-Score of Validation is: 63.07 %
+F1-score of Training is: 78.75 %
+F1-Score of Validation is: 63.39 %
 ----------------------------------------
 RandomForestClassifier with-SMOTE
-F1-score of Training is: 87.77 %
-F1-Score of Validation is: 61.15 %
+F1-score of Training is: 87.49 %
+F1-Score of Validation is: 61.30 %
 ----------------------------------------
